@@ -1,0 +1,60 @@
+Build me a **complete advanced portfolio website** with the following requirements:
+
+1. General:
+   - The website must be fully professional, extremely fast, and modern.
+   - Use Tailwind CSS or a premium UI framework with smooth animations and transitions (Framer Motion, GSAP, etc.).
+   - Include multiple sliders, parallax effects, and scroll animations to make it visually stunning.
+   - Add both dark and light mode toggle.
+   - Fully responsive (desktop, tablet, mobile).
+   - Keep everything optimized for performance and smooth UX.
+
+2. Branding:
+   - Name: Abbas Ali
+   - Phone: 03370616691
+   - Email: abbasallibaloch@gmail.com
+
+3. Pages:
+   - Home:
+     - Hero section with my name ("Abbas Ali") and title ("Full Stack MERN Developer").
+     - Add a background animation or particle effect.
+     - Below hero section, show dummy project cards (just project image + project name).  
+       - On clicking any card → open a detail section or modal with dummy description and extra images.  
+       - No GitHub or Live Demo links, only dummy description and visuals.  
+     - Add a ticker-style slider (continuous scrolling text):  
+       "MERN Stack Developer | Building Scalable Applications | Open to Opportunities"
+   - About:
+     - My bio, skills (Frontend, Backend, Database, DevOps) shown with animated progress bars or interactive cards.
+     - Use modern animations to make this section engaging.
+   - Projects:
+     - Show the same dummy projects again but in a larger, more detailed view.  
+     - Each project displayed as a card (image + name).  
+     - On clicking a project card → open a modal with advanced animations, showing multiple related images and a dummy description.  
+     - Keep everything sleek and modern, no GitHub or live demo links.
+   - Services:
+     - List professional services such as Full Stack Development, API Development, Database Design, Deployment, etc.
+     - Use cards or icons with hover animations.
+   - Contact:
+     - A professional contact form (name, email, message).
+     - On submit, show a nice success animation (no backend needed, just dummy for now).
+     - Also display phone number and email clearly with icons.
+   - Resume:
+     - A page with a "Download Resume" button (dummy PDF for now).
+     - Include an animated timeline of experience and education.
+
+4. Dummy Projects (to be used in both Home and Projects pages):
+   - MERN E-Commerce Platform → dummy images + description.
+   - Real-Time Chat App → dummy images + description.
+   - Resume Builder Web App → dummy images + description.
+   - Task Management System → dummy images + description.
+   - Blogging Platform → dummy images + description.
+
+5. Extra Features:
+   - Heavy use of animations and sliders throughout the site.
+   - Navbar and footer with smooth hover effects.
+   - Modal popups must open with smooth scaling/fade animations.
+   - Add subtle hover animations on all buttons and cards.
+   - Smooth scrolling across the site.
+   - SEO-friendly metadata.
+
+Goal:
+   - Create a **professional, modern, animation-rich, and highly advanced portfolio website** for Abbas Ali, with dummy projects and a stunning design that feels premium and fast.
